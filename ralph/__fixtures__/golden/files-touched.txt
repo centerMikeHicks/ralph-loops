@@ -1,0 +1,2 @@
+packages/compiler/src/emitters/ddl.ts
+packages/compiler/__golden__/incident.sql

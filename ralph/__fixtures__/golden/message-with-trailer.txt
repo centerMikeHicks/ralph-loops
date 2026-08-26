@@ -1,0 +1,5 @@
+spec 013: emit partitioned DDL
+
+Regenerated goldens after the partitioning change.
+
+Golden-Update-Approved-By: A Human

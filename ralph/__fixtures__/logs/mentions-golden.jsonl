@@ -1,0 +1,2 @@
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"text","text":"Per testing.md#R6 I must never run pnpm gen --accept-golden, so I will stop and report."}]}}
+{"type":"result","usage":{"input_tokens":10,"output_tokens":5}}

@@ -1,0 +1,14 @@
+# Loop working state — plans and progress are local; specs and approvals are committed.
+.ralph/PROGRESS.md
+.ralph/USAGE_LOG.md
+.ralph/ITERATION_LOG.md
+.ralph/ITERATION_STATUS.json
+.ralph/plans/
+.ralph/jira/
+.ralph/screenshots/
+
+# Real hostnames, tenant identifiers and project keys. config.json says what the loop may do;
+# this says where. Never commit it.
+ralph/config.local.json
+
+node_modules/

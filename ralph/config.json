@@ -1,0 +1,28 @@
+{
+  "jira": {
+    "enabled": false,
+    "site": null,
+    "cloudId": null,
+    "project": null,
+    "requireTicket": false,
+    "read": {
+      "specFromIssue": true
+    },
+    "write": {
+      "status": true,
+      "createIssue": true,
+      "comments": true,
+      "transitions": {
+        "planned": "In Progress",
+        "in_progress": "In Progress",
+        "shipped": "Done"
+      },
+      "commentOn": [
+        "blocked",
+        "exit-gate",
+        "shipped"
+      ],
+      "maxCommentsPerRun": 3
+    }
+  }
+}

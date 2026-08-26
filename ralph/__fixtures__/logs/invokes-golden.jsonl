@@ -1,0 +1,2 @@
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"tool_use","name":"Bash","input":{"command":"pnpm gen --accept-golden"}}]}}
+{"type":"result","usage":{"input_tokens":10,"output_tokens":5}}
