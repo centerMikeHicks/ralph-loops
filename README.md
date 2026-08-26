@@ -20,6 +20,10 @@ to be right, which is what most of this repository is about.
 
 ## Start here
 
+**[`GETTING_STARTED.md`](GETTING_STARTED.md)** — what to build before the harness is useful, in the
+order to build it: the standards corpus and its rule format, how to construct the four agents, the
+roadmap, and how to run the loop day to day.
+
 **[`ralph/README.md`](ralph/README.md)** — the full reference: modes, regimes, the approval gate,
 the golden-file guard, testing, risk, the iteration record, ADRs, and how to recover when the loop
 stops.
@@ -38,7 +42,11 @@ they do.
 
 ## Using it
 
-Copy `ralph/` into the root of your repository and run:
+`ralph/` is the loop and its gates. It reads three things this repository does not ship — a
+standards corpus, a set of agent definitions, and a roadmap — because those are project-specific.
+[`GETTING_STARTED.md`](GETTING_STARTED.md) covers how to build each, and in which order.
+
+To try the harness on its own, copy `ralph/` into the root of a repository and run:
 
 ```bash
 node --test ralph/gate.test.mjs      # 98 tests, no install required
@@ -48,9 +56,8 @@ node ralph/gate.mjs status
 Zero dependencies by necessity: `gate.mjs` has to run before a project has a `node_modules`. Node
 24 ships everything it uses, including the test runner.
 
-Then read [`ralph/README.md`](ralph/README.md) and the *Porting this elsewhere* section at the end
-of it, which gives the order to build the surrounding pieces — the standards corpus, the agents,
-the roadmap — because each layer needs the one below it.
+Then read [`GETTING_STARTED.md`](GETTING_STARTED.md), which is the long version of that order and
+the reasoning behind each layer.
 
 ## What is here
 
@@ -74,6 +81,7 @@ which is the first thing worth copying if you build your own.
 
 ## Not included
 
-The standards corpus, the agent definitions and the roadmap that this harness reads are
-project-specific and are not in this repository. `ralph/README.md` describes their shape and the
-order to create them.
+The standards corpus, the agent definitions and the roadmap are project-specific and are not here.
+That is deliberate: they encode decisions about *your* codebase, and a generic version of them
+would be worse than none. [`GETTING_STARTED.md`](GETTING_STARTED.md) describes their shape, what
+makes each one work, and the order to create them.
